@@ -184,6 +184,7 @@ docker-compose exec backend python manage.py parse_banks
 ---
 
 ## 📁 Структура проекта
+Структура проекта показана не вся, для более легкого понимания.
 
 ```
 kz-banks-directory/
@@ -323,11 +324,6 @@ cd frontend && npm run lint
 4. Отправьте в branch (`git push origin feature/amazing-feature`)
 5. Откройте Pull Request
 
----
-
-## 📝 Лицензия
-
-Распространяется под лицензией MIT. См. файл `LICENSE` для получения дополнительной информации.
 
 ---
 
