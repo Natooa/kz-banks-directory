@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
+.nuxt/
+dist/
+
+# Docker
+postgres_data/
+
+# Media
+backend/media/
